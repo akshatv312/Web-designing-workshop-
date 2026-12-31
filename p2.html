@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delicious Restaurant</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #dfead8;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .menu-container {
+      width: 100%;
+      max-width: 1100px;
+      background-color: #ffffff;
+      border: 2px solid #8b3a3a;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .menu-header {
+      background-color: #8b3a3a;
+      color: #ffffff;
+      padding: 16px 24px;
+    }
+
+    .menu-header h1 {
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+    }
+
+    .menu-header p {
+      font-size: 0.9rem;
+      opacity: 0.92;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      padding: 24px;
+    }
+
+    .menu-card {
+      border: 1px solid #e0d6d6;
+      border-radius: 8px;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background-color: #fffdfd;
+    }
+
+    .circle-img {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      border: 6px solid var(--ring-color, #e67e22);
+      background-color: #f7f7f7;
+      margin-bottom: 14px;
+    }
+
+    .item-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #222222;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .item-desc {
+      font-size: 0.8rem;
+      color: #666666;
+      line-height: 1.35;
+      margin-bottom: 12px;
+      min-height: 34px;
+    }
+
+    .item-price {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #8b3a3a;
+      margin-bottom: 12px;
+    }
+
+    .add-btn {
+      margin-top: auto;
+      background-color: #e67e22;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background-color: #cf6d17;
+    }
+  </style>
+</head>
+<body>
+  <main class="menu-container">
+    <header class="menu-header">
+      <h1>Delicious Restaurant</h1>
+      <p>Good food, fresh ingredients, great taste</p>
+    </header>
+
+    <section class="menu-grid">
+      <article class="menu-card" style="--ring-color: #e67e22;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Pizza</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹199</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+
+      <article class="menu-card" style="--ring-color: #d35400;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Burger</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹149</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+
+      <article class="menu-card" style="--ring-color: #f1c40f;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Pasta</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹179</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+
+      <article class="menu-card" style="--ring-color: #27ae60;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Salad</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹99</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+
+      <article class="menu-card" style="--ring-color: #2980b9;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Sandwich</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹129</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+
+      <article class="menu-card" style="--ring-color: #8e44ad;">
+        <div class="circle-img"></div>
+        <h2 class="item-title">Cake</h2>
+        <p class="item-desc">Freshly prepared</p>
+        <div class="item-price">₹149</div>
+        <button class="add-btn" type="button">Add to Cart</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
